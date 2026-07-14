@@ -10,8 +10,6 @@ venv/
 env/
 
 # Environment files
-.env
-.env.*
 
 # Testing artifacts
 .pytest_cache/
@@ -19,9 +17,10 @@ env/
 htmlcov/
 
 # IDE files
-.vscode/
 .idea/
 
 # OS files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
